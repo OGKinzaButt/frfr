@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>KHAADI</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    .logo {
+      font-weight: bold;
+      font-size: 24px;
+    }
+
+    .badge-sale {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: red;
+      color: white;
+      padding: 5px 10px;
+      font-size: 12px;
+    }
+
+    .product-card {
+      position: relative;
+    }
+
+    .circle-img img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container">
+    <a class="navbar-brand logo" href="#">KHAADI</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="#">NEW IN</a></li>
+        <li class="nav-item"><a class="nav-link text-danger" href="#">FROM RAMADAN TO EID</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">READY TO WEAR</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">FABRICS</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">SALE</a></li>
+      </ul>
+
+      <div>
+        <i class="fa fa-search me-3"></i>
+        <i class="fa fa-heart me-3"></i>
+        <i class="fa fa-user me-3"></i>
+        <i class="fa fa-shopping-bag"></i>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="container mt-3">
+  <p>Home > New In > Tailored</p>
+</div>
+
+<!-- CATEGORY CIRCLES -->
+<div class="container text-center mt-4">
+  <div class="row justify-content-center">
+
+    <div class="col-md-3">
+      <div class="circle-img">
+        <img src="https://images.unsplash.com/photo-1733470324488-d0e10d014d80?q=80&w=687" alt="">
+      </div>
+      <p>Tailored: Sunlit Petals</p>
+    </div>
+
+    <div class="col-md-3">
+      <div class="circle-img">
+        <img src="https://images.unsplash.com/photo-1733209589780-99d3a8a3b3e4?q=80&w=687" alt="">
+      </div>
+      <p>Tailored: Floral Ease</p>
+    </div>
+
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<div class="container mt-5">
+  <div class="row g-4">
+
+    <!-- Product 1 -->
+    <div class="col-md-3">
+      <div class="card product-card">
+        <div class="badge-sale">SALE</div>
+        <img src="https://plus.unsplash.com/premium_photo-1673757106128-eaab1a42ca49?q=80&w=687" class="card-img-top" alt="">
+        <div class="card-body text-center">
+          <h6>Printed | Jacquard</h6>
+          <p>Printed Co-ord Set</p>
+          <p class="fw-bold">Rs. 3,500</p>
+          <button class="btn btn-dark btn-sm">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="col-md-3">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1733209587957-7fd1ccbdfa87?q=80&w=687" class="card-img-top" alt="">
+        <div class="card-body text-center">
+          <h6>Printed | Jacquard</h6>
+          <p>3 Piece Set</p>
+          <p class="fw-bold">Rs. 8,999</p>
+          <button class="btn btn-dark btn-sm">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="col-md-3">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1733209588000-339b73c36575?q=80&w=687" class="card-img-top" alt="">
+        <div class="card-body text-center">
+          <h6>Printed | Jacquard</h6>
+          <p>3 Piece Khaddar</p>
+          <p class="fw-bold">Rs. 9,999</p>
+          <button class="btn btn-dark btn-sm">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white mt-5 p-4">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4">
+        <h5>ABOUT</h5>
+        <p>About Us</p>
+        <p>Careers</p>
+        <p>Store Locator</p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>CUSTOMER SERVICE</h5>
+        <p>Contact Us</p>
+        <p>Delivery & Orders</p>
+        <p>Returns & Exchange</p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>FOLLOW US</h5>
+        <i class="fab fa-facebook me-3"></i>
+        <i class="fab fa-instagram me-3"></i>
+        <i class="fab fa-twitter"></i>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-3">
+      © 2026 KHAADI. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
